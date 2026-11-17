@@ -65,6 +65,10 @@
   .paso .pn { width:26px; height:26px; border-radius:50%; background:var(--teal); color:var(--marfil); font-size:12px; font-weight:700; display:flex; align-items:center; justify-content:center; margin-bottom:10px; }
   .paso p { font-size:14px; color:var(--gris); }
   .paso strong { color:var(--azul); }
+  .pasos.g3 { grid-template-columns:repeat(3,1fr); }
+  .pasos.g5 { grid-template-columns:repeat(5,1fr); }
+  @media (max-width:900px) { .pasos.g3, .pasos.g5 { grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); } }
+  .vg-h { font-family:'Playfair Display',serif; font-size:22px; font-weight:700; color:var(--azul); margin-top:44px; }
   .curso-ctas { margin-top:34px; display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
 
   /* ── NAV ─────────────────────────────────────────────────────── */
@@ -643,11 +647,11 @@
       <div class="vcard-body">
         <div class="vlabel">Vector G · Asesoría de proyectos &nbsp;·&nbsp; <span style="color:#0D5C47;">💻 Virtual</span></div>
         <h3>Asesoría de tesis y proyectos de investigación</h3>
-        <p>Diagnóstico gratis, clínicas grupales y paquetes para pregrado, posgrado y emprendedores. Classroom y Google Meet.</p>
+        <p>Método paso a paso para su tesis o proyecto, con aula en Classroom, sesiones por Meet y preparación de la defensa. Para pregrado, posgrado y emprendedores.</p>
       </div>
       <div class="vcard-price">
-        <div class="amt">desde $10</div>
-        <div class="note">diagnóstico gratuito de 20 min</div>
+        <div class="amt">Gratis</div>
+        <div class="note">diagnóstico de 20 min por Meet</div>
       </div>
       <div class="vcard-arrow">→</div>
     </a>
@@ -775,32 +779,60 @@
   <h2 class="section-title">Su proyecto de investigación, <em>con método y con plazos</em></h2>
   <p class="section-sub">Tesis, trabajos de grado y proyectos de emprendedores económicos, sociales y financieros. Acompañamiento metodológico por Classroom y Google Meet. El trabajo y su autoría son suyos; usted recibe método, revisión y preparación de la defensa.</p>
 
+  <h3 class="vg-h">Cómo se hace</h3>
+  <div class="pasos g5">
+    <div class="paso"><div class="pn">1</div><p><strong>Diagnóstico gratuito</strong> de 20 minutos por Meet: conocemos su proyecto, su nivel y la fecha de entrega o defensa.</p></div>
+    <div class="paso"><div class="pn">2</div><p><strong>Propuesta personalizada.</strong> Por mensaje privado recibe el servicio recomendado, las fechas y las condiciones, junto con un contrato de asesoría de una página.</p></div>
+    <div class="paso"><div class="pn">3</div><p><strong>Su aula en Classroom.</strong> Un tema por etapa, con material, tarea, rúbrica y comentarios privados en cada entrega.</p></div>
+    <div class="paso"><div class="pn">4</div><p><strong>Sesiones por Meet</strong> de 60 minutos. Después de cada una recibe un resumen escrito con decisiones, compromisos y fecha de la próxima.</p></div>
+    <div class="paso"><div class="pn">5</div><p><strong>Entrega y defensa.</strong> Revisión final, lista de verificación y simulacro de defensa con las preguntas que haría el jurado.</p></div>
+  </div>
+
+  <h3 class="vg-h">Qué recorre en el aula</h3>
   <div class="table-scroll">
   <table class="curso-table">
-    <thead><tr><th>Servicio</th><th>Para quién</th><th>Precio (USD)</th></tr></thead>
+    <thead><tr><th>Etapa</th><th>Qué trabaja</th><th>Qué recibe</th></tr></thead>
     <tbody>
-      <tr><td>Diagnóstico de proyecto, 20 minutos por Meet</td><td>Todos</td><td>Gratis</td></tr>
-      <tr><td>Clínica de Proyecto grupal, 90 minutos</td><td>Estudiantes de pregrado y posgrado</td><td>10 por persona</td></tr>
-      <tr><td>Sesión individual de 60 minutos</td><td>Pregrado / posgrado / emprendedores</td><td>15 / 30 / 40</td></tr>
-      <tr><td>Paquete Pregrado, 4 semanas</td><td>Proyecto o trabajo de grado</td><td>60</td></tr>
-      <tr><td>Paquete Ruta de Tesis, 8 semanas</td><td>Especialización</td><td>200</td></tr>
-      <tr><td>Paquete Ruta de Tesis, 8 semanas</td><td>Maestría</td><td>300</td></tr>
-      <tr><td>Paquete Ruta de Tesis, 8 semanas</td><td>Doctorado</td><td>400</td></tr>
-      <tr><td>Ampliación: artículo científico, 4 semanas (maestría) o 5 semanas (doctorado)</td><td>Maestría y doctorado, después de la Ruta de Tesis</td><td>120 maestría / 144 doctorado</td></tr>
-      <tr><td>Paquete Proyecto Factible, 4 semanas</td><td>Emprendedores económicos, sociales y financieros</td><td>180</td></tr>
-      <tr><td>Revisión de un capítulo o sección, hasta 25 páginas</td><td>Todos, entrega en 3 días hábiles</td><td>25</td></tr>
-      <tr><td>Simulacro de defensa, 60 minutos</td><td>Todos</td><td>30</td></tr>
+      <tr><td>1. Diagnóstico</td><td>Su tema, su nivel y el calendario de su institución</td><td>Ficha de diagnóstico y calendario de entregas</td></tr>
+      <tr><td>2. Problema y objetivos</td><td>Planteamiento del problema, objetivos y contribución del trabajo</td><td>Guía y modelo, con revisión y rúbrica</td></tr>
+      <tr><td>3. Marco teórico</td><td>Antecedentes, estado del arte y bases teóricas</td><td>Matriz de fuentes y revisión</td></tr>
+      <tr><td>4. Método</td><td>Diseño, variables o categorías y consistencia</td><td>Matriz de consistencia y revisión</td></tr>
+      <tr><td>5. Instrumentos y análisis</td><td>Instrumento, plan de análisis y criterios de rigor</td><td>Guía de instrumentos y revisión</td></tr>
+      <tr><td>6. Redacción y normas</td><td>Capítulos, citación y normas de su universidad</td><td>Lista de verificación del documento</td></tr>
+      <tr><td>7. Defensa</td><td>Presentación y respuesta al jurado</td><td>Guía de presentación y simulacro</td></tr>
     </tbody>
   </table>
   </div>
-  <p class="curso-note">Pago en bolívares a la tasa BCV del día, por pago móvil, con recibo individual. Paquetes: 50% al iniciar y 50% a mitad del servicio. Cupos limitados cada mes. Próximamente, en enero de 2027: Taller grupal de Proyecto de Investigación.</p>
+  <p class="curso-note">El paquete de pregrado recorre las etapas 1, 2, 4 y 7. El de Proyecto Factible sustituye el marco teórico y los instrumentos por mercado y beneficiarios, y por viabilidad técnica, económica y social.</p>
 
-  <div class="pasos">
-    <div class="paso"><div class="pn">1</div><p><strong>Diagnóstico gratuito</strong> de 20 minutos para conocer su proyecto y su plazo.</p></div>
-    <div class="paso"><div class="pn">2</div><p><strong>Propuesta</strong> con servicio, precio y fechas, y contrato de asesoría de una página.</p></div>
-    <div class="paso"><div class="pn">3</div><p><strong>Su aula en Classroom</strong> con tareas, rúbricas y comentarios privados; sesiones por Meet.</p></div>
-    <div class="paso"><div class="pn">4</div><p><strong>Entrega y defensa</strong> con revisión final y simulacro.</p></div>
+  <h3 class="vg-h">Ventajas del servicio</h3>
+  <div class="pasos g3">
+    <div class="paso"><p><strong>Un camino claro.</strong> Sabe qué hacer cada semana, en qué orden y con qué criterio se revisa.</p></div>
+    <div class="paso"><p><strong>Su calendario primero.</strong> El plan se ajusta a las fechas y normas de su institución, que prevalecen sobre cualquier modelo.</p></div>
+    <div class="paso"><p><strong>Revisión con respuesta.</strong> Observaciones en 3 días hábiles, con un máximo de tres aspectos por mejorar y una acción concreta para cada uno.</p></div>
+    <div class="paso"><p><strong>Atención personal.</strong> Se atienden pocos proyectos a la vez, para que cada uno reciba tiempo real de revisión.</p></div>
+    <div class="paso"><p><strong>Todo queda registrado.</strong> Entregas, comentarios y resúmenes de sesión quedan en su aula, para retomar en cualquier momento.</p></div>
+    <div class="paso"><p><strong>Llega preparado a la defensa.</strong> Practica con simulacro y con las preguntas que más teme del jurado.</p></div>
   </div>
+
+  <h3 class="vg-h">Servicios disponibles</h3>
+  <div class="table-scroll">
+  <table class="curso-table">
+    <thead><tr><th>Servicio</th><th>Para quién</th><th>Duración y modalidad</th></tr></thead>
+    <tbody>
+      <tr><td>Diagnóstico de proyecto</td><td>Todos</td><td>20 minutos por Meet, gratuito</td></tr>
+      <tr><td>Clínica de Proyecto grupal</td><td>Estudiantes de pregrado y posgrado</td><td>90 minutos por Meet, cupo limitado</td></tr>
+      <tr><td>Sesión individual</td><td>Pregrado, posgrado y emprendedores</td><td>60 minutos por Meet</td></tr>
+      <tr><td>Paquete Pregrado</td><td>Proyecto o trabajo de grado</td><td>4 semanas</td></tr>
+      <tr><td>Paquete Ruta de Tesis</td><td>Especialización, maestría y doctorado</td><td>8 semanas</td></tr>
+      <tr><td>Ampliación: artículo científico</td><td>Maestría y doctorado, después de la Ruta de Tesis</td><td>4 semanas (maestría) o 5 semanas (doctorado)</td></tr>
+      <tr><td>Paquete Proyecto Factible</td><td>Emprendedores económicos, sociales y financieros</td><td>4 semanas</td></tr>
+      <tr><td>Revisión de un capítulo o sección</td><td>Todos</td><td>Hasta 25 páginas, entrega en 3 días hábiles</td></tr>
+      <tr><td>Simulacro de defensa</td><td>Todos</td><td>60 minutos por Meet</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="curso-note">Cada proyecto es distinto: el servicio recomendado, su costo y las condiciones de pago se le informan por mensaje privado después del primer contacto, sin compromiso. Cupos limitados cada mes. Próximamente, en enero de 2027: Taller grupal de Proyecto de Investigación.</p>
 
   <div class="gregori-credit" style="margin-top:36px;">
     <div class="gc-label">Reglas del servicio</div>
